@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Data/">
+    <File Path="ApplicationDbContext.cs" />
+  </Folder>
+  <Folder Name="/Models/">
+    <File Path="Employee.cs" />
+  </Folder>
+  <Project Path="EmplyeeManagerApp.csproj" />
+</Solution>
